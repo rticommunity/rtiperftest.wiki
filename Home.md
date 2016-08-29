@@ -1,4 +1,4 @@
-# RTI Perftest (master)
+# RTI Perftest
 
 Find all the information about RTI Perftest in the following documents:
 
