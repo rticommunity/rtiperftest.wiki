@@ -8,7 +8,7 @@ Find all the information about RTI Perftest in the following documents:
 4. [Overview](https://github.com/rticommunity/rtiperftest/blob/master/srcDoc/md/overview.md)
 5. [Download Instructions](https://github.com/rticommunity/rtiperftest/blob/master/srcDoc/md/download_instructions.md)
 6. [Code Generation And Compilation](https://github.com/rticommunity/rtiperftest/blob/master/srcDoc/md/code_generation_and_compilation.md)
-7. [Modify RTI Perftest for Larger Samples](https://github.com/rticommunity/rtiperftest/blob/master/srcDoc/md/large_samples.md)
+7. [Using Large Samples](https://github.com/rticommunity/rtiperftest/blob/master/srcDoc/md/large_samples.md)
 8. [Test execution](https://github.com/rticommunity/rtiperftest/blob/master/srcDoc/md/execution.md)
 9. [Test Parameters](https://github.com/rticommunity/rtiperftest/blob/master/srcDoc/md/test_parameters.md)
 10. [Command-Line Examples](https://github.com/rticommunity/rtiperftest/blob/master/srcDoc/md/command_line_examples.md)
