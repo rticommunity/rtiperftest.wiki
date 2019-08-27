@@ -4,4 +4,5 @@
 4.  [Execution](https://github.com/rticommunity/rtiperftest/blob/master/srcDoc/execution.rst)
 5.  [Command-Line Parameters](https://github.com/rticommunity/rtiperftest/blob/master/srcDoc/command_line_parameters.rst)
 6.  [Use-Cases And Examples](https://github.com/rticommunity/rtiperftest/blob/master/srcDoc/examples.rst)  
-7.  [Release Notes](https://github.com/rticommunity/rtiperftest/blob/master/srcDoc/release_notes.rst)
+7.  [Optimizing Your OS For Network Performance](https://github.com/rticommunity/rtiperftest/blob/master/srcDoc/tuning_os.rst)
+8.  [Release Notes](https://github.com/rticommunity/rtiperftest/blob/master/srcDoc/release_notes.rst)
